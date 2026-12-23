@@ -1,8 +1,5 @@
 -- not renamed. do it urself
 
--- Decompiled by decoding the embedded string table and folding constant arithmetic.
--- Original logic and obfuscated identifier names are preserved. Do not execute untrusted scripts.
-
 local _bK = (function()
     local _a = game:GetService("TweenService")
     local _b = game:GetService("CoreGui")
